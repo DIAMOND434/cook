@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+    
+}
+
+
+
+main {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.main {
+    width: 90%;
+    max-width: 1200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 0;
+}
+
+.text {
+    max-width: 500px;
+}
+
+.text h4 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.text p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #555;
+}
+
+.main img {
+    width: 45%;
+    max-width: 500px;
+}

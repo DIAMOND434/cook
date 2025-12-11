@@ -1,0 +1,322 @@
+body{
+   
+}
+
+.wrapper{
+  margin: 0 auto;
+}
+
+.header{
+    display: flex;
+    width: 1440px;
+    height:32px ;
+    justify-content: space-between;
+    margin: 0 auto;
+    border: 2px solid  #D27722;
+
+}
+
+.header ul{
+display: flex;
+gap: 10px;
+list-style: none;
+align-items: center;
+
+}
+
+.head1{
+     display: flex;
+    gap: 32px;
+}
+
+.head1 ul {
+gap: 10px;
+}
+
+.head2{
+gap: 40px;
+}
+
+.header button{
+background-color:#D27722;
+color: white;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Outfit", sans-serif;
+}
+
+body {
+  background-color: #fff;
+  color: #1a1a1a;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 0;
+}
+
+.head1 {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.header ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 24px;
+}
+
+.header ul li span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+.head2 {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header select {
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  cursor: pointer;
+}
+
+.header button {
+  background-color: #d27722;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.header button:hover {
+  background-color: #b65d19;
+}
+
+
+main {
+  margin-top: 60px;
+}
+
+.cook {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.text h1 {
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #1a1a1a;
+}
+
+.text h1 span {
+  color: #d27722;
+ 
+}
+
+.text p {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.button1 {
+  display: flex;
+  gap: 16px;
+  margin-top: 30px;
+}
+
+.button1 button {
+  width: 160px;
+  height: 48px;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.button1 button:first-child {
+  background-color: #d27722;
+  color: white;
+}
+
+.button1 button:first-child:hover {
+  background-color: #b65d19;
+}
+
+.button1 button:last-child {
+  background: transparent;
+  color: #d27722;
+  border: 2px solid #d27722;
+}
+
+
+
+.cook img {
+  width: 500px;
+  border-radius: 16px;
+}
+
+.ocenka{
+  margin-top: 120px;
+    width: 1085px;
+    height: 148px;
+    display: flex;
+    margin: 0 auto;
+    background-color:#FFDBB8;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.ocenki p {
+color: #1a1a1a;
+}
+
+.ocenki h4{
+font-size: 40px;
+font-weight:700 ;
+color: #D27722;
+
+}
+
+.vegan{
+  display: flex;
+  border: 1px solid #FFDBB8;
+  width: 421px;
+  height: 121px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 16px;
+  gap: 10px;
+  margin: 50px;
+  margin-left: 1100px;
+
+}
+
+.vegan h4{
+font-size: 24px;
+font-weight: 600;
+}
+.strelkas{
+  position: sticky;
+}
+
+.explore{
+  display: flex;
+ justify-content:space-between ;
+ margin: 0 auto;
+ width: 1440px;
+
+}
+
+.lixts{
+  margin: 0 auto;
+  gap: 10px;
+  display: flex;
+}
+.search{
+  margin:  0 auto;
+  display: flex;
+  border: 2px solid black;
+  
+}
+
+.menui {
+  margin-top: 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+
+.backery {
+  width: 100%;
+  height: auto;
+  padding: 32px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: #D27722;
+  border: 1px solid #ffffff;
+}
+
+.bbq {
+  width: 100%;
+  height: auto;
+  padding: 32px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+}
+
+
+.backery p {
+  color: #ffffff;
+}
+
+.bactext h4 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: #ccc;
+}
+
+.bactext p {
+  font-size: 14px;
+  line-height: 1.4;
+  color: #ffffff;
+}
+
+
+.img1 {
+  width: 52px;
+  height: 52px;
+}
+
+
+.bbq {
+  margin: 0;
+}
+
+.bbqtext p h4{
+color: black;
+}
